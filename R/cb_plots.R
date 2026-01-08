@@ -134,4 +134,4 @@ cb_plot_filters <- function(cohort){
 }
 
 # ggplot exposed objects, mark them as global
-utils::globalVariables(c("_id", "number", "_id", "total"))
+utils::globalVariables(c("_id", "number", "_id", "total", "id"))
